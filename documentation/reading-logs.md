@@ -1,5 +1,7 @@
 # How to read Aloha POS logs and logs of products closely tied to Aloha
 
+...and logs of products closely tied to Aloha
+
 What I teach agents who are in mentorship or who come to me for help is that it is important to learn how the product works when everything is perfect, what each log shows, and why a certain error may or may not be a false positive.
 
 If you know how the system works flawlessly, it won't be hard for you to determine where the error is.
