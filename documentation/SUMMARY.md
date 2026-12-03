@@ -1,6 +1,6 @@
 # Table of contents
 
-* [Welcome](README.md)
+* [Welcome](welcome.md)
 
 * [Printer Troubleshooting](printer-troubleshooting.md)
 

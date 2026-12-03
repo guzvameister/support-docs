@@ -1,3 +1,5 @@
+# Introduction
+
 Welcome to the short and brief Aloha POS troubleshooting documentation website.
 
 The purpose of this website is to understand the process behind each task, product or device, therefore making it easier to understand where the problem is.
