@@ -1,0 +1,12 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: Support Docs
+  structure:
+        - type: space
+          key: space-2
+          title: Documentation
+          path: documentation
+          - type: space
+          default: true
+          content:
+          directory: ./documentation
